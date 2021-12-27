@@ -4,6 +4,5 @@ Socket.IO is a library for managing two-way peer-to-peer or (in our case) client
 
 ### Links
 
-- Getting Started: <https://socket.io/get-started/chat>
-- Docs: <https://socket.io/docs/v4/>
-- Video Tutorial: <https://www.youtube.com/watch?v=1BfCnjr_Vjg>
+- Website: <https://socket.io/>
+- A Video Tutorial: <https://www.youtube.com/watch?v=1BfCnjr_Vjg>
