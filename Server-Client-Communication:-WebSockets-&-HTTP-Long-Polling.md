@@ -6,7 +6,7 @@ A web socket is a two-way connection, in this case between a client and the serv
 
 Unfortunately, a web socket connection can't always be established. In this case, one can simply have the client periodically ask (poll) the server for updates. If the client sends update requests often enough, HTTP polling can be used to approximate live updates.
 
-Thankfully, instead of implementing any of this directly, the project uses the [Socket.IO](#) library to manage server-client communication.
+Thankfully, instead of implementing any of this directly, the project uses the [Socket.IO](socket.io) library to manage server-client communication.
 
 ### Links
 
