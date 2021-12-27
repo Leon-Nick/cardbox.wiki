@@ -1,6 +1,6 @@
 ### Summary
 
-Sass is a CSS extension language. That means writing Sass is basically just writing CSS, only it gives the developer a number of things CSS doesn't, including:
+Sass is a CSS extension language, adding a number of additional features including:
 
 - convenient reusable variables
 - significantly more readable nested selectors
