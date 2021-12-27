@@ -7,7 +7,7 @@ Sass is a CSS extension language which adds a number of features including:
 - reusable styles via mixins
 - a more organized codebase with multiple modular partials instead of one massive CSS file
 
-Sass must be compiled to CSS before being sent to the browser; the project uses [Parcel](#) to automate this compilation.
+Sass must be compiled to CSS before being sent to the browser; the project uses [Parcel](parceljs) to automate this compilation.
 
 ### Links
 
