@@ -1,6 +1,6 @@
 ### Summary
 
-Typescript is a Javascript extension language which adds strong, static typing to Javascript, as well as derived benefits such as type hinting extensions for most popular code editors. It must be compiled into Javascript before being send to the browser; the project uses [Parcel](#) to automate this compilation.
+Typescript is a language that extends Javascript, adding strong, static typing (as well as benefits such as type hinting in one's code editor). It must be compiled into Javascript before being send to the browser; the project uses [Parcel](#) to automate this compilation. As a note, most popular Javascript libraries offer some compatibility with Typescript; the project uses the Typescript versions of all listed libraries.
 
 ### Links
 
