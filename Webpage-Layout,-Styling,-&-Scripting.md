@@ -1,7 +1,7 @@
 ### Summary
 
 Web apps generally use HTML to define their layout, CSS to define that layout's style and appearance, and Javascript to dynamically add, modify, and interact with both layout elements and their styling.  
-This project uses plain HTML for layout, [Sass](sass) instead of CSS, and [Typescript](typescript) instead of Javascript.
+This project uses plain HTML for layout, [Sass](sass) instead of CSS, and [Typescript](typescript) instead of Javascript. It uses [Parcel](parceljs) to compile its Sass and Typescript into CSS and Javascript respectively.
 
 ### Links
 
