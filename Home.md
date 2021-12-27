@@ -1,9 +1,8 @@
 ## The Basics
 
-- [HTML, CSS, and Javascript](#)
-- [NPM](#)
-- [Node](#)
-- [Canvas](#)
+- [HTML, CSS, Javascript](#)
+- [Node, NPM](#)
+- [Canvas, WebGL](#)
 - [WebSockets](#)
 
 ## Libraries
