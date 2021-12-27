@@ -29,7 +29,7 @@ The purpose of this wiki is to educate newly minted web developers on the tools,
 
 - the developer opens a command line in the project folder
 - they type `npm run dev`
-- the Node process reads the `"scripts"` subfield of the projects top-level `package.json`
+- the Node process reads the `"scripts"` subfield of the project's top-level `package.json`
 - it resolves `dev` to a [concurrently](wiki/concurrently) command, which runs the following commands in parallel:
   - `browser-watch`, which is defined under `/browser/package.json` as an alias for a [parcel](wiki/parceljs) command
   - `server-watch`, which is defined under `/server/package.json` as an alias for a [typescript](wiki/typescript) compiler command
