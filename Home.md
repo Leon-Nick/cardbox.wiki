@@ -1,19 +1,19 @@
-## The Basics
+## Concepts
 
-- [HTML, CSS, Javascript](#)
-- [Node, NPM](#)
-- [Canvas, WebGL](#)
-- [WebSockets](#)
+- [Webpage Layout, Styling, & Scripting](#)
+- [NodeJS: The Server, Package Manager, & Runtime Environment](#)
+- [Browser Rendering: Canvas & WebGL](#)
+- [Server-Client Communication: WebSockets & HTTP Long Polling](#)
 
 ## Libraries
 
-  - [Pixi](#)
+  - [PixiJS](#)
   - [Socket.IO](#)
-  - [Express](#)
+  - [ExpressJS](#)
 
 ## Development Tools
 
   - [Sass](#)
-  - [Parcel](#)
+  - [ParcelJS](#)
   - [Typescript](#)
   - [Nodemon](#)
