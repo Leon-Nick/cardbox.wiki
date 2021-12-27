@@ -1,6 +1,6 @@
 ### Summary
 
-Sass is a CSS extension language, adding a number of additional features including:
+Sass is a CSS extension language which adds a number of features including:
 
 - convenient reusable variables
 - significantly more readable nested selectors
