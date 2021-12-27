@@ -1,5 +1,3 @@
-# Project Walkthrough
-
 ## The Basics
 
 - [HTML, CSS, and Javascript](#)
