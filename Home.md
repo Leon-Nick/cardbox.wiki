@@ -17,3 +17,13 @@
   - [Typescript](wiki/typescript)
   - [ParcelJS](wiki/parceljs)
   - [Nodemon](wiki/nodemon)
+  - [Concurrently](wiki/concurrently)
+
+## Blow-By-Blow Commentary
+
+### Developing the app
+
+- open a command line in the project folder
+- type `npm run dev`
+- the Node process doesn't immediately recognize the `dev` command, so it looks in the project's top-level `package.json` file
+- there it finds the `"scripts"` subfield, which 
