@@ -14,6 +14,6 @@
 ## Development Tools
 
   - [Sass](#)
-  - [ParcelJS](#)
   - [Typescript](#)
+  - [ParcelJS](#)
   - [Nodemon](#)
