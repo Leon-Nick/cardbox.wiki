@@ -1,3 +1,7 @@
+## Introduction
+
+The purpose of this wiki is to educate newly minted web developers on the tools, technologies, libraries, and frameworks used in the creation and maintenance of this project.
+
 ## Concepts
 
 - [Webpage Layout, Styling, & Scripting](wiki/webpage-layout,-styling,-&-scripting)
