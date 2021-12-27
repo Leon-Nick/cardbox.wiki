@@ -5,6 +5,13 @@ This project uses plain HTML for layout, [Sass](sass) instead of CSS, and [Types
 
 ### Links
 
+#### Video Tutorials
+
 - HTML: <https://www.youtube.com/watch?v=ok-plXXHlWw>
 - CSS: <https://www.youtube.com/watch?v=OEV8gMkCHXQ>
 - Javascript: <https://www.youtube.com/watch?v=9emXNzqCKyg>
+
+#### Text/Interactive Tutorials
+
+- CSS: <https://www.w3schools.com/css/>
+- Javascript: <https://javascript.info/>
