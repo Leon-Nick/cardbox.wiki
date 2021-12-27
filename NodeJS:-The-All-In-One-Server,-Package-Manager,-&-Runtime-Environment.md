@@ -6,7 +6,7 @@ Node's built-in libraries are intended for server-side Javascript applications, 
 
 However, Node's built-in libraries don't do everything. The project relies on a few external libraries; it uses Node's default package manager, NPM ("Node Package Manager") to download and manage them.
 
-The project uses a Node server, but instead of using Node directly it uses the [ExpressJS](#) framework.
+The project uses a Node server, but instead of using Node directly it uses the [ExpressJS](expressjs) framework.
 
 ### Links
 
