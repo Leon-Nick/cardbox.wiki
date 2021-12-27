@@ -11,3 +11,4 @@ Thankfully, instead of implementing any of this directly, the project uses the [
 ### Links
 
 - Web Sockets and Socket.IO: <https://www.youtube.com/watch?v=1BfCnjr_Vjg>
+- Guide to HTTP Long Polling: <https://javascript.info/long-polling>
