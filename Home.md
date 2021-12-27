@@ -19,11 +19,27 @@
   - [Nodemon](wiki/nodemon)
   - [Concurrently](wiki/concurrently)
 
-## Blow-By-Blow Commentary
+## Step By Step Processes
 
 ### Developing the app
 
-- open a command line in the project folder
-- type `npm run dev`
-- the Node process doesn't immediately recognize the `dev` command, so it looks in the project's top-level `package.json` file
-- there it finds the `"scripts"` subfield, which 
+- the developer opens a command line in the project folder
+- they type `npm run dev`
+- the Node process reads the `"scripts"` subfield of the projects top-level `package.json`
+- it resolves `dev` to a [concurrently](wiki/concurrently) command, which runs the following commands in parallel:
+  - `browser-watch`, which is defined under `/browser/package.json` as an alias for a [parcel](wiki/parceljs) command
+  - `server-watch`, which is defined under `/server/package.json` as an alias for a [typescript](wiki/typescript) compiler command
+  - `server-dev`, which is an alias for a [nodemon](wiki/nodemon) command
+- taken together, this means that:
+  - whenever the developer edits one of the server source files, it triggers a recompilation into javascript, which triggers a server restart
+  - whenever the developer edits one of the browser source files, it triggers a parcel automatic recompilation, which also triggers a server restart
+
+### Using the app
+
+- the user navigates to the website's URL
+- their browser sends the server a request
+- the server responds by sending a bundle of HTML, Javascript, and CSS (the front-end component of the web app)
+- once their browser loads the HTML and Javascript:
+  - the Socket.IO script begins attempting to establish a live connection to the server
+  - the Pixi script begins rendering a graphical sandbox to the `<canvas>` element defined in the HTML
+- if all goes well, the user's browser now has an interactive sandbox, updating live as it exchanges data streams with the server
