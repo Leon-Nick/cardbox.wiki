@@ -1,6 +1,6 @@
 ### Summary
 
-Nodemon is a utility for re-compiling and restarting a server script whenever it detects a file change. The project uses nodemon for convenience when developing its server-side component.
+Nodemon is a utility for re-compiling and restarting a NodeJS server whenever a file change is detected. The project uses nodemon for convenience when developing its server-side components.
 
 ### Links
 
